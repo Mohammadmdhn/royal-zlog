@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+latest.json
+health.json
+z.log*
+job-*.json
+recovery-review*.json
+*.gcode
